@@ -1,0 +1,14 @@
+[project]
+name = "unipus"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.markdown"
+requires-python = ">=3.10"
+dependencies = [
+  "playwright>=1.41.0",
+  "loguru>=0.7.2",
+  "rich>=13.7.1",
+]
+
+[project.scripts]
+unipus-assistant = "unipus_assistant.cli:main"

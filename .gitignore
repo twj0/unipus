@@ -1,0 +1,24 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+_deprecated/
+.claude/
+f12-developer
+*.md
+
+# data
+data/
+
+# test files
+test*.py
+
+# js
+node
+node_modules/
